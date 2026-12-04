@@ -30,3 +30,5 @@ From the patient room example in [Guide 1](01-what-is-project-management.md):
 5. **Communicate and record it.** Update the plan and tell everyone who depends on it.
 
 Checklist: [Risk and Change Review](../checklists/risk-and-change-review-checklist.md)
+
+**Related tools:** [Risk Register with Automatic Scoring (Excel)](../tools/risk-register-with-scoring.xlsx) · [The PMP Exam Mindset: 9 Rules](05-pmp-exam-mindset-9-rules.md)

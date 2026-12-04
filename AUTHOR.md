@@ -25,7 +25,12 @@ In "What is Project Management?", Samin explains that working on hospital projec
 | 2026-10-31 | [PMP Exam Prep: Project Management Essentials](https://www.youtube.com/watch?v=Kqo0o0_QQKU) |
 | 2026-11-04 | [Short: How a project moves from a big idea to a finished result](https://www.youtube.com/shorts/LLP_yqnJBss) |
 | 2026-11-05 | [Short: Good project management is more than building a schedule](https://www.youtube.com/shorts/CcHzclCh-3A) |
-| 2026-11-23 | [Why Most Projects Fail Before They Start (5 Steps to Fix It)](https://www.youtube.com/watch?v=ZPpq8Pobk5g) |
+| 2026-11-23 | [5 Things That Can Make or Break a Project](https://www.youtube.com/watch?v=ZPpq8Pobk5g) |
+| 2026-11-25 | [Short: 1 PMP Question: What Would You Do First?](https://www.youtube.com/shorts/01oTT0_S4Xg) |
+| 2026-11-26 | [Short: What Does a Project Manager Do? 6 Jobs](https://www.youtube.com/shorts/qIEl_PCczd8) |
+| 2026-11-27 | [Short: Why Projects Fail: 3 Things Nobody Did](https://www.youtube.com/shorts/yoGGy9XovPw) |
+| 2026-11-28 | [9 Rules to Help You Pass the PMP Exam](https://www.youtube.com/watch?v=co35oDTpoIA) |
+| 2026-12-03 | [PMP in 2027: $1,000 Cost vs. $135K Salary—Is It Worth It?](https://www.youtube.com/watch?v=aDfEZkTyeNI) |
 
 ## Publications
 - Salehi, S. (2026). *Project Management Resources by Samin Salehi, PMP* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24490626

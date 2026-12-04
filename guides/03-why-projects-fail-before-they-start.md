@@ -1,6 +1,6 @@
 # Why Projects Fail Before They Start: A Map of Core PM Concepts
 
-*By Samin Salehi, PMP ([ORCID](https://orcid.org/0009-0005-4143-2816)) · Companion notes for the Project Manager Land video [Why Most Projects Fail Before They Start (5 Steps to Fix It)](https://www.youtube.com/watch?v=ZPpq8Pobk5g) (Nov 2026)*
+*By Samin Salehi, PMP ([ORCID](https://orcid.org/0009-0005-4143-2816)) · Companion notes for the Project Manager Land video [5 Things That Can Make or Break a Project](https://www.youtube.com/watch?v=ZPpq8Pobk5g) (originally titled "Why Most Projects Fail Before They Start") (Nov 2026)*
 
 > **Note:** these notes follow the video's chapter outline. The explanations are standard project management practice written for this repository, not a transcript. Watch the video for Samin's own explanation.
 
@@ -78,3 +78,5 @@ Always check current eligibility rules with the certifying body.
 
 ### Putting it all together
 Before the work starts, confirm you have: an agreed goal, a written scope with exclusions, a realistic schedule built from a WBS, named decision-makers, a risk register, and a change process. Use the [Project Kickoff Checklist](../checklists/project-kickoff-checklist.md).
+
+**Try the numbers:** the [Earned Value Calculator](../tools/earned-value-calculator.xlsx) computes schedule and cost variance week by week.
